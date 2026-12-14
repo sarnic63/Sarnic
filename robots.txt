@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--sarn-3oa75b.com/sitemap.xml

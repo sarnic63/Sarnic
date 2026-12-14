@@ -1,0 +1,6 @@
+# AdSense onaylanınca:
+# 1) Bu dosyanın adını "ads.txt" yapın.
+# 2) Aşağıdaki satırdaki pub-0000000000000000 kısmını kendi yayıncı kimliğinizle değiştirin
+#    (AdSense > Hesap > Hesap bilgileri > Yayıncı kimliği; "ca-" öneki OLMADAN yazılır).
+# 3) Bu açıklama satırlarını silmeniz gerekmez.
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
